@@ -1,0 +1,2052 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Special Gift For You 🕷️🎂</title>
+  <!-- Google Fonts untuk tipografi bulat playful, teks ucapan rapi, dan font bersih untuk layar Rotate -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg-crimson: #881c23;
+      --bg-crimson-dark: #6d141a;
+      --btn-slate: #52647a;
+      --btn-slate-shadow: #354252;
+      --card-cream: #f7efea;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-crimson);
+      color: #ffffff;
+    }
+
+    /* Tekstur kain kanvas/rajutan merah marun seperti di video */
+    .fabric-bg {
+      background-color: #881b22;
+      background-image:
+        radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0),
+        radial-gradient(rgba(0, 0, 0, 0.14) 1px, transparent 0),
+        repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.06) 0px, rgba(0, 0, 0, 0.06) 1px, transparent 1px, transparent 4px),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0px, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 4px),
+        radial-gradient(circle at center, #96222a 0%, #6d1319 100%);
+      background-size: 8px 8px, 8px 8px, 4px 4px, 4px 4px, 100% 100%;
+      background-position: 0 0, 4px 4px, 0 0, 0 0, 0 0;
+    }
+
+    /* Latar Tirai Beludru Merah Berlipit dengan Pencahayaan Tengah & Vignette Gelap */
+    .velvet-curtain-bg {
+      background-color: #4a090e;
+      background-image:
+        radial-gradient(ellipse at 50% 34%, rgba(210, 48, 62, 0.28) 0%, rgba(74, 9, 14, 0.35) 55%, rgba(16, 2, 4, 0.88) 100%),
+        repeating-linear-gradient(90deg,
+          rgba(12, 1, 3, 0.72) 0px,
+          rgba(148, 22, 33, 0.42) 14px,
+          rgba(232, 72, 86, 0.22) 24px,
+          rgba(92, 12, 19, 0.55) 36px,
+          rgba(12, 1, 3, 0.76) 48px);
+      background-size: 100% 100%, 48px 100%;
+    }
+
+    .font-display {
+      font-family: 'Fredoka', cursive, sans-serif;
+      letter-spacing: 0.01em;
+    }
+
+    .font-script {
+      font-family: 'Great Vibes', cursive;
+    }
+
+    .text-shadow-pop {
+      text-shadow: 0 3px 0 rgba(70, 10, 14, 0.65), 0 6px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Tombol Pill 3D Slate-Blue seperti di video */
+    .pill-btn {
+      background: linear-gradient(180deg, #5d7087 0%, #4c5d72 100%);
+      box-shadow: 0 5px 0 #323e4d, 0 10px 20px rgba(0, 0, 0, 0.32);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.14s ease, filter 0.14s ease;
+      cursor: pointer;
+    }
+
+    .pill-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 7px 0 #323e4d, 0 14px 24px rgba(0, 0, 0, 0.36);
+    }
+
+    .pill-btn:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #323e4d, 0 5px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Tombol Dark Glass/Pill untuk Halaman Tirai Beludru */
+    .curtain-pill-btn {
+      background: linear-gradient(180deg, rgba(44, 44, 50, 0.94) 0%, rgba(22, 22, 26, 0.98) 100%);
+      box-shadow: 0 4px 0 rgba(8, 8, 10, 0.9), 0 8px 18px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.14s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+
+    .curtain-pill-btn:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(180deg, rgba(60, 60, 68, 0.96) 0%, rgba(30, 30, 36, 0.98) 100%);
+    }
+
+    .curtain-pill-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 rgba(8, 8, 10, 0.9), 0 4px 10px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Animasi Dekorasi Scrapbook */
+    @keyframes swaySpider {
+
+      0%,
+      100% {
+        transform: rotate(-5deg) translateY(0px);
+      }
+
+      50% {
+        transform: rotate(6deg) translateY(4px);
+      }
+    }
+
+    @keyframes spinDisco {
+      0% {
+        transform: rotate(-3deg);
+      }
+
+      50% {
+        transform: rotate(3deg);
+      }
+
+      100% {
+        transform: rotate(-3deg);
+      }
+    }
+
+    @keyframes pixelIdle {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-4px);
+      }
+    }
+
+    @keyframes floatPop {
+      0% {
+        opacity: 0;
+        transform: scale(0.85) translateY(14px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .animate-sway {
+      transform-origin: top center;
+      animation: swaySpider 3.8s ease-in-out infinite;
+    }
+
+    .animate-disco {
+      transform-origin: top center;
+      animation: spinDisco 4.5s ease-in-out infinite;
+    }
+
+    .animate-pixel {
+      animation: pixelIdle 1.8s steps(2, end) infinite;
+    }
+
+    .screen-enter {
+      animation: floatPop 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* ============================================================
+       ANIMASI TRANSISI "ROTATE YOUR PHONE / THIS VIDEO IS HORIZONTAL"
+       ============================================================ */
+    #rotate-phone-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background-color: #000000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      pointer-events: all;
+    }
+
+    #rotate-phone-overlay.active {
+      display: flex;
+    }
+
+    @keyframes rotateStageGroup {
+      0% {
+        transform: rotate(-90deg) scale(0.96);
+        opacity: 1;
+        filter: none;
+      }
+
+      23.33% {
+        transform: rotate(-90deg) scale(0.96);
+        opacity: 1;
+        filter: none;
+      }
+
+      33.5% {
+        transform: rotate(-45deg) scale(0.99);
+        opacity: 1;
+        filter: none;
+      }
+
+      42% {
+        transform: rotate(3deg) scale(1.02);
+        opacity: 1;
+        filter: none;
+      }
+
+      45% {
+        transform: rotate(0deg) scale(1);
+        opacity: 1;
+        filter: none;
+      }
+
+      75% {
+        transform: rotate(0deg) scale(1);
+        opacity: 1;
+        filter: none;
+      }
+
+      78.5% {
+        transform: rotate(0deg) scaleX(1.08) scaleY(0.96) translateX(-4px);
+        opacity: 1;
+        filter: drop-shadow(-5px 0 0 rgba(0, 255, 255, 0.85)) drop-shadow(5px 0 0 rgba(255, 50, 80, 0.85)) blur(0.6px);
+      }
+
+      84% {
+        transform: rotate(0deg) scaleX(1.22) scaleY(0.92) translateX(5px);
+        opacity: 0.92;
+        filter: drop-shadow(-9px 0 1px rgba(0, 255, 255, 0.95)) drop-shadow(9px 0 1px rgba(255, 45, 75, 0.95)) blur(2.2px);
+      }
+
+      92% {
+        transform: rotate(0deg) scaleX(1.45) scaleY(0.84) translateX(-3px);
+        opacity: 0.45;
+        filter: drop-shadow(-14px 0 2px rgba(0, 255, 255, 0.7)) drop-shadow(14px 0 2px rgba(255, 45, 75, 0.7)) blur(5px);
+      }
+
+      100% {
+        transform: rotate(0deg) scaleX(1.65) scaleY(0.75);
+        opacity: 0;
+        filter: drop-shadow(-18px 0 3px rgba(0, 255, 255, 0)) drop-shadow(18px 0 3px rgba(255, 45, 75, 0)) blur(9px);
+      }
+    }
+
+    @keyframes rgbGlitchOverlay {
+
+      0%,
+      75% {
+        opacity: 0;
+        transform: translateX(0) scaleY(1);
+      }
+
+      77% {
+        opacity: 0.85;
+        transform: translateX(-6px) scaleY(1.02);
+        background: repeating-linear-gradient(0deg,
+            rgba(0, 255, 255, 0.09) 0px,
+            rgba(0, 255, 255, 0.09) 2px,
+            transparent 2px,
+            transparent 6px,
+            rgba(255, 40, 80, 0.09) 6px,
+            rgba(255, 40, 80, 0.09) 8px,
+            transparent 8px,
+            transparent 13px);
+      }
+
+      83% {
+        opacity: 0.95;
+        transform: translateX(8px) scaleX(1.12);
+      }
+
+      90% {
+        opacity: 0.7;
+        transform: translateX(-10px) scaleX(1.24);
+      }
+
+      96%,
+      100% {
+        opacity: 0;
+        transform: translateX(0) scaleX(1.35);
+      }
+    }
+
+    .rotate-stage-group {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      transform: rotate(-90deg) scale(0.96);
+      transform-origin: center center;
+    }
+
+    .rotate-phone-overlay.running .rotate-stage-group {
+      animation: rotateStageGroup 3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .rotate-glitch-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+    }
+
+    .rotate-phone-overlay.running .rotate-glitch-layer {
+      animation: rgbGlitchOverlay 3s linear forwards;
+    }
+
+    /* ============================================================
+       ANIMASI KHUSUS 2 LILIN DI HALAMAN LOADING (5 DETIK)
+       ============================================================ */
+    @keyframes tallCandleBlow {
+
+      0%,
+      100% {
+        transform: rotate(0deg) scaleY(1);
+      }
+
+      18% {
+        transform: rotate(-5deg) scaleY(1.03);
+      }
+
+      32%,
+      78% {
+        transform: rotate(8deg) scaleY(0.98);
+      }
+
+      90% {
+        transform: rotate(0deg) scaleY(1);
+      }
+    }
+
+    @keyframes flameDance {
+
+      0%,
+      100% {
+        transform: scale(1) rotate(-2deg);
+      }
+
+      25% {
+        transform: scale(1.08, 0.94) rotate(4deg);
+      }
+
+      50% {
+        transform: scale(0.95, 1.07) rotate(-4deg);
+      }
+
+      75% {
+        transform: scale(1.05, 0.96) rotate(3deg);
+      }
+    }
+
+    @keyframes shortCandleBlown {
+
+      0%,
+      26%,
+      88%,
+      100% {
+        transform: rotate(0deg) translateX(0);
+      }
+
+      34%,
+      76% {
+        transform: rotate(7deg) translateX(5px);
+      }
+
+      45% {
+        transform: rotate(9deg) translateX(7px);
+      }
+
+      58% {
+        transform: rotate(6deg) translateX(4px);
+      }
+
+      70% {
+        transform: rotate(8deg) translateX(6px);
+      }
+    }
+
+    @keyframes shortFlameWind {
+
+      0%,
+      26%,
+      88%,
+      100% {
+        transform: rotate(0deg) scale(1, 1);
+        opacity: 1;
+      }
+
+      34%,
+      76% {
+        transform: rotate(52deg) scale(0.65, 1.25) translate(6px, -4px);
+        opacity: 0.78;
+      }
+
+      52% {
+        transform: rotate(64deg) scale(0.5, 1.35) translate(8px, -5px);
+        opacity: 0.65;
+      }
+    }
+
+    @keyframes eyesOpenCycle {
+
+      0%,
+      27%,
+      86%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      31%,
+      82% {
+        opacity: 0;
+        transform: scale(0.6);
+      }
+    }
+
+    @keyframes eyesClosedCycle {
+
+      0%,
+      27%,
+      86%,
+      100% {
+        opacity: 0;
+        transform: scale(0.7);
+      }
+
+      31%,
+      82% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes windStream {
+
+      0%,
+      26% {
+        opacity: 0;
+        stroke-dashoffset: 60;
+        transform: translateX(-6px);
+      }
+
+      34% {
+        opacity: 0.95;
+        stroke-dashoffset: 25;
+        transform: translateX(0px);
+      }
+
+      65% {
+        opacity: 0.9;
+        stroke-dashoffset: 0;
+        transform: translateX(8px);
+      }
+
+      82%,
+      100% {
+        opacity: 0;
+        stroke-dashoffset: -30;
+        transform: translateX(14px);
+      }
+    }
+
+    .tall-candle-group {
+      transform-origin: 95px 195px;
+      animation: tallCandleBlow 2.5s ease-in-out infinite;
+    }
+
+    .short-candle-group {
+      transform-origin: 205px 195px;
+      animation: shortCandleBlown 2.5s ease-in-out infinite;
+    }
+
+    .tall-flame {
+      transform-origin: 95px 52px;
+      animation: flameDance 0.45s ease-in-out infinite;
+    }
+
+    .short-flame {
+      transform-origin: 205px 102px;
+      animation: shortFlameWind 2.5s ease-in-out infinite;
+    }
+
+    .short-eyes-open {
+      transform-origin: 205px 146px;
+      animation: eyesOpenCycle 2.5s ease-in-out infinite;
+    }
+
+    .short-eyes-closed {
+      transform-origin: 205px 146px;
+      animation: eyesClosedCycle 2.5s ease-in-out infinite;
+    }
+
+    .wind-gust-1 {
+      stroke-dasharray: 45;
+      animation: windStream 2.5s ease-in-out infinite;
+    }
+
+    .wind-gust-2 {
+      stroke-dasharray: 38;
+      animation: windStream 2.5s ease-in-out infinite 0.12s;
+    }
+
+    .wind-gust-3 {
+      stroke-dasharray: 30;
+      animation: windStream 2.5s ease-in-out infinite 0.22s;
+    }
+
+    /* Filmstrip Komik Vintage di Sisi Kiri */
+    .comic-strip-container {
+      position: fixed;
+      left: -58px;
+      top: 10%;
+      width: 175px;
+      height: 115%;
+      transform: rotate(-18deg);
+      transform-origin: top left;
+      z-index: 4;
+      pointer-events: none;
+      opacity: 0.92;
+      filter: drop-shadow(4px 8px 14px rgba(0, 0, 0, 0.45));
+    }
+
+    @media (max-width: 640px) {
+      .comic-strip-container {
+        left: -76px;
+        width: 135px;
+        opacity: 0.78;
+      }
+    }
+
+    /* Laba-laba pada mini-game */
+    #game-spider {
+      position: absolute;
+      width: 56px;
+      height: 56px;
+      cursor: pointer;
+      z-index: 25;
+      touch-action: manipulation;
+      transition: transform 0.08s ease;
+      filter: drop-shadow(0 5px 6px rgba(0, 0, 0, 0.45));
+    }
+
+    #game-spider:active {
+      transform: scale(0.84);
+    }
+
+    @keyframes spiderLegWiggle {
+
+      0%,
+      100% {
+        transform: rotate(-4deg);
+      }
+
+      50% {
+        transform: rotate(4deg);
+      }
+    }
+
+    .spider-legs {
+      transform-origin: center;
+      animation: spiderLegWiggle 0.16s infinite alternate;
+    }
+
+    /* Styling Buku Binder Dua Halaman */
+    .binder-book {
+      background: linear-gradient(90deg, #faf7f4 0%, #ffffff 48%, #ece6e1 50%, #ffffff 52%, #f7f3ef 100%);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.65), inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+    }
+
+    .binder-ring {
+      width: 14px;
+      height: 24px;
+      border-radius: 999px;
+      border: 3px solid #18181b;
+      background: linear-gradient(90deg, #52525b 0%, #18181b 60%, #3f3f46 100%);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+    }
+
+    .polaroid-card {
+      background: #ffffff;
+      padding: 6px 6px 18px 6px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+      border-radius: 4px;
+    }
+  </style>
+</head>
+
+<body class="fabric-bg relative w-full h-full overflow-hidden select-none">
+
+  <!-- Input File Tersembunyi Opsional untuk Mengganti Foto Polaroid "Favorite person" -->
+  <input type="file" id="favorite-photo-input" accept="image/*" class="hidden"
+    onchange="handleFavoritePhotoUpload(event)" />
+
+  <!-- ============================================================
+       DEKORASI SCRAPBOOK SPIDER-MAN (SCREEN 1 - 4)
+       ============================================================ -->
+  <div id="scrapbook-decorations" class="pointer-events-none fixed inset-0 z-10 overflow-hidden">
+    <!-- Jaring Laba-laba Sudut Kiri Atas -->
+    <svg
+      class="fixed top-0 left-0 w-36 sm:w-52 md:w-64 h-36 sm:h-52 md:h-64 text-white/95 drop-shadow-[0_4px_10px_rgba(0,0,0,0.35)]"
+      viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="0" y1="0" x2="210" y2="35" />
+        <line x1="0" y1="0" x2="185" y2="105" />
+        <line x1="0" y1="0" x2="135" y2="165" />
+        <line x1="0" y1="0" x2="75" y2="205" />
+        <line x1="0" y1="0" x2="18" y2="215" />
+        <path d="M42,0 Q38,38 0,44" />
+        <path d="M84,0 Q76,76 0,88" />
+        <path d="M126,0 Q114,114 0,132" />
+        <path d="M168,0 Q152,152 0,176" />
+        <path d="M206,22 Q184,184 14,212" />
+      </g>
+    </svg>
+
+    <!-- Chibi Spider-Man Bergelantungan di Kiri Atas -->
+    <div
+      class="fixed top-0 left-9 sm:left-16 md:left-24 w-14 sm:w-20 md:w-24 animate-sway drop-shadow-[0_8px_12px_rgba(0,0,0,0.45)]">
+      <svg viewBox="0 0 100 155" class="w-full h-full overflow-visible" xmlns="http://www.w3.org/2000/svg">
+        <line x1="50" y1="0" x2="50" y2="54" stroke="#f4f4f5" stroke-width="2.2" />
+        <path d="M36,74 L16,50 L23,44 L41,66" fill="#d9232e" stroke="#18181b" stroke-width="2.2"
+          stroke-linejoin="round" />
+        <path d="M16,50 L23,44 L27,49 L20,55 Z" fill="#1d4ed8" stroke="#18181b" stroke-width="2" />
+        <path d="M64,74 L84,50 L77,44 L59,66" fill="#d9232e" stroke="#18181b" stroke-width="2.2"
+          stroke-linejoin="round" />
+        <path d="M84,50 L77,44 L73,49 L80,55 Z" fill="#1d4ed8" stroke="#18181b" stroke-width="2" />
+        <ellipse cx="50" cy="84" rx="22" ry="28" fill="#d9232e" stroke="#18181b" stroke-width="2.5" />
+        <path d="M30,76 Q50,82 70,76 M31,90 Q50,96 69,90 M50,56 L50,112" stroke="#18181b" stroke-width="1.4"
+          opacity="0.65" fill="none" />
+        <path d="M34,84 C34,74 47,76 47,85 C47,90 34,90 34,84 Z" fill="#ffffff" stroke="#18181b" stroke-width="2.2" />
+        <path d="M66,84 C66,74 53,76 53,85 C53,90 66,90 66,84 Z" fill="#ffffff" stroke="#18181b" stroke-width="2.2" />
+        <path d="M40,109 L33,134 L41,136 L47,112" fill="#1d4ed8" stroke="#18181b" stroke-width="2.2"
+          stroke-linejoin="round" />
+        <path d="M60,109 L67,134 L59,136 L53,112" fill="#1d4ed8" stroke="#18181b" stroke-width="2.2"
+          stroke-linejoin="round" />
+        <ellipse cx="36" cy="138" rx="7" ry="4.5" fill="#d9232e" stroke="#18181b" stroke-width="2" />
+        <ellipse cx="64" cy="138" rx="7" ry="4.5" fill="#d9232e" stroke="#18181b" stroke-width="2" />
+      </svg>
+    </div>
+
+    <!-- Jaring Laba-laba Sudut Kanan Atas -->
+    <svg
+      class="fixed top-0 right-0 w-44 sm:w-64 md:w-80 h-44 sm:h-64 md:h-80 text-white/95 drop-shadow-[0_4px_12px_rgba(0,0,0,0.35)]"
+      viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="260" y1="0" x2="10" y2="35" />
+        <line x1="260" y1="0" x2="35" y2="115" />
+        <line x1="260" y1="0" x2="95" y2="185" />
+        <line x1="260" y1="0" x2="165" y2="235" />
+        <line x1="260" y1="0" x2="235" y2="255" />
+        <path d="M212,0 Q216,44 260,50" />
+        <path d="M164,0 Q172,88 260,100" />
+        <path d="M116,0 Q128,132 260,150" />
+        <path d="M68,0 Q84,176 260,200" />
+        <path d="M22,22 Q46,216 242,248" />
+      </g>
+    </svg>
+
+    <!-- Bola Disko Silver di Kanan Atas -->
+    <div
+      class="fixed top-0 right-14 sm:right-24 md:right-32 w-16 sm:w-24 md:w-28 animate-disco drop-shadow-[0_10px_18px_rgba(0,0,0,0.5)]">
+      <svg viewBox="0 0 120 140" class="w-full h-full overflow-visible" xmlns="http://www.w3.org/2000/svg">
+        <line x1="60" y1="0" x2="60" y2="34" stroke="#e4e4e7" stroke-width="2" />
+        <circle cx="60" cy="76" r="40" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+        <g fill="#f8fafc" stroke="#64748b" stroke-width="0.7">
+          <rect x="34" y="46" width="10" height="8" rx="1" transform="rotate(-12 34 46)" />
+          <rect x="48" y="42" width="11" height="8" rx="1" />
+          <rect x="63" y="42" width="11" height="8" rx="1" />
+          <rect x="77" y="47" width="10" height="8" rx="1" transform="rotate(12 77 47)" />
+          <rect x="26" y="59" width="11" height="9" rx="1" transform="rotate(-10 26 59)" />
+          <rect x="41" y="56" width="12" height="9" rx="1" />
+          <rect x="57" y="56" width="12" height="9" rx="1" />
+          <rect x="73" y="56" width="12" height="9" rx="1" />
+          <rect x="88" y="60" width="10" height="9" rx="1" transform="rotate(12 88 60)" />
+          <rect x="24" y="73" width="11" height="9" rx="1" />
+          <rect x="39" y="70" width="12" height="9" rx="1" />
+          <rect x="55" y="70" width="13" height="9" rx="1" fill="#ffffff" />
+          <rect x="72" y="70" width="12" height="9" rx="1" />
+          <rect x="88" y="73" width="11" height="9" rx="1" />
+          <rect x="28" y="87" width="11" height="8" rx="1" transform="rotate(10 28 87)" />
+          <rect x="43" y="85" width="12" height="8" rx="1" />
+          <rect x="59" y="85" width="12" height="8" rx="1" />
+          <rect x="75" y="85" width="11" height="8" rx="1" />
+          <rect x="36" y="99" width="11" height="7" rx="1" transform="rotate(15 36 99)" />
+          <rect x="51" y="98" width="12" height="7" rx="1" />
+          <rect x="67" y="98" width="11" height="7" rx="1" transform="rotate(-12 67 98)" />
+        </g>
+        <path d="M60,52 L63,71 L82,74 L63,77 L60,96 L57,77 L38,74 L57,71 Z" fill="#ffffff" opacity="0.9" />
+      </svg>
+    </div>
+
+    <!-- Filmstrip Komik Vintage di Sisi Kiri -->
+    <div class="comic-strip-container">
+      <svg viewBox="0 0 180 760" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="0" width="150" height="760" fill="#e7b878" stroke="#5c3818" stroke-width="3" />
+        <g fill="#4a1418">
+          <rect x="18" y="14" width="14" height="22" rx="3" />
+          <rect x="18" y="54" width="14" height="22" rx="3" />
+          <rect x="18" y="94" width="14" height="22" rx="3" />
+          <rect x="18" y="134" width="14" height="22" rx="3" />
+          <rect x="18" y="174" width="14" height="22" rx="3" />
+          <rect x="18" y="214" width="14" height="22" rx="3" />
+          <rect x="18" y="254" width="14" height="22" rx="3" />
+          <rect x="18" y="294" width="14" height="22" rx="3" />
+          <rect x="18" y="334" width="14" height="22" rx="3" />
+          <rect x="18" y="374" width="14" height="22" rx="3" />
+          <rect x="18" y="414" width="14" height="22" rx="3" />
+          <rect x="18" y="454" width="14" height="22" rx="3" />
+          <rect x="18" y="494" width="14" height="22" rx="3" />
+          <rect x="18" y="534" width="14" height="22" rx="3" />
+          <rect x="18" y="574" width="14" height="22" rx="3" />
+          <rect x="18" y="614" width="14" height="22" rx="3" />
+          <rect x="18" y="654" width="14" height="22" rx="3" />
+          <rect x="18" y="694" width="14" height="22" rx="3" />
+          <rect x="138" y="14" width="14" height="22" rx="3" />
+          <rect x="138" y="54" width="14" height="22" rx="3" />
+          <rect x="138" y="94" width="14" height="22" rx="3" />
+          <rect x="138" y="134" width="14" height="22" rx="3" />
+          <rect x="138" y="174" width="14" height="22" rx="3" />
+          <rect x="138" y="214" width="14" height="22" rx="3" />
+          <rect x="138" y="254" width="14" height="22" rx="3" />
+          <rect x="138" y="294" width="14" height="22" rx="3" />
+          <rect x="138" y="334" width="14" height="22" rx="3" />
+          <rect x="138" y="374" width="14" height="22" rx="3" />
+          <rect x="138" y="414" width="14" height="22" rx="3" />
+          <rect x="138" y="454" width="14" height="22" rx="3" />
+          <rect x="138" y="494" width="14" height="22" rx="3" />
+          <rect x="138" y="534" width="14" height="22" rx="3" />
+          <rect x="138" y="574" width="14" height="22" rx="3" />
+          <rect x="138" y="614" width="14" height="22" rx="3" />
+          <rect x="138" y="654" width="14" height="22" rx="3" />
+          <rect x="138" y="694" width="14" height="22" rx="3" />
+        </g>
+
+        <rect x="40" y="24" width="90" height="150" fill="#f7e3b5" stroke="#291d14" stroke-width="2.5" />
+        <circle cx="85" cy="95" r="34" fill="#d93829" stroke="#291d14" stroke-width="2" />
+        <path d="M62,78 L108,112 M108,78 L62,112 M85,61 L85,129 M51,95 L119,95" stroke="#291d14" stroke-width="1.6" />
+        <polygon points="44,30 96,30 92,56 44,56" fill="#fffbeb" stroke="#291d14" stroke-width="1.8" />
+        <text x="50" y="44" font-size="9" font-weight="bold" fill="#1f2937">SPIDER</text>
+        <text x="50" y="53" font-size="8" font-weight="bold" fill="#1f2937">SENSE!</text>
+
+        <rect x="40" y="190" width="90" height="165" fill="#dbeafe" stroke="#291d14" stroke-width="2.5" />
+        <path d="M40,295 Q85,255 130,305 L130,355 L40,355 Z" fill="#3b82f6" stroke="#291d14" stroke-width="2" />
+        <circle cx="76" cy="245" r="18" fill="#ef4444" stroke="#291d14" stroke-width="2" />
+        <path d="M66,242 L74,244 L68,248 Z M86,242 L78,244 L84,248 Z" fill="#ffffff" stroke="#291d14"
+          stroke-width="1.4" />
+
+        <rect x="40" y="372" width="90" height="160" fill="#fef3c7" stroke="#291d14" stroke-width="2.5" />
+        <rect x="48" y="380" width="54" height="32" rx="4" fill="#ffffff" stroke="#291d14" stroke-width="1.8" />
+        <text x="54" y="393" font-size="8" font-weight="bold" fill="#111827">THIS IS</text>
+        <text x="54" y="402" font-size="8" font-weight="bold" fill="#111827">NO PLACE</text>
+        <text x="54" y="410" font-size="7.5" font-weight="bold" fill="#b91c1c">TO PLAY!</text>
+        <circle cx="96" cy="472" r="24" fill="#dc2626" stroke="#291d14" stroke-width="2" />
+        <path d="M76,464 L116,480 M96,448 L96,496" stroke="#1e293b" stroke-width="1.6" />
+
+        <rect x="40" y="548" width="90" height="170" fill="#fde68a" stroke="#291d14" stroke-width="2.5" />
+        <polygon points="85,568 94,594 122,594 99,610 108,636 85,620 62,636 71,610 48,594 76,594" fill="#ef4444"
+          stroke="#291d14" stroke-width="2" />
+        <text x="58" y="685" font-size="11" font-weight="bold" fill="#1f2937">THWIP!</text>
+      </svg>
+    </div>
+
+    <!-- Pixel-Art Spider-Man di Sudut Kiri Bawah -->
+    <div
+      class="fixed bottom-4 left-4 sm:bottom-6 sm:left-7 w-16 sm:w-20 md:w-24 animate-pixel drop-shadow-[0_6px_12px_rgba(0,0,0,0.5)]">
+      <svg viewBox="0 0 16 20" class="w-full h-full" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
+        <rect x="5" y="1" width="6" height="1" fill="#18181b" />
+        <rect x="4" y="2" width="8" height="4" fill="#dc2626" />
+        <rect x="3" y="3" width="1" height="3" fill="#dc2626" />
+        <rect x="12" y="3" width="1" height="3" fill="#dc2626" />
+        <rect x="5" y="3" width="2" height="2" fill="#ffffff" />
+        <rect x="9" y="3" width="2" height="2" fill="#ffffff" />
+        <rect x="5" y="5" width="2" height="1" fill="#18181b" />
+        <rect x="9" y="5" width="2" height="1" fill="#18181b" />
+        <rect x="4" y="6" width="8" height="5" fill="#dc2626" />
+        <rect x="7" y="7" width="2" height="2" fill="#18181b" />
+        <rect x="2" y="6" width="2" height="3" fill="#dc2626" />
+        <rect x="12" y="6" width="2" height="3" fill="#dc2626" />
+        <rect x="2" y="9" width="2" height="2" fill="#2563eb" />
+        <rect x="12" y="9" width="2" height="2" fill="#2563eb" />
+        <rect x="4" y="11" width="8" height="3" fill="#2563eb" />
+        <rect x="5" y="14" width="2" height="4" fill="#2563eb" />
+        <rect x="9" y="14" width="2" height="4" fill="#2563eb" />
+        <rect x="4" y="18" width="3" height="1" fill="#dc2626" />
+        <rect x="9" y="18" width="3" height="1" fill="#dc2626" />
+      </svg>
+    </div>
+
+    <!-- Tiga Stiker Bintang Merah Ber-Outline Putih di Sudut Kanan Bawah -->
+    <div
+      class="fixed bottom-3 right-3 sm:bottom-5 sm:right-6 w-36 sm:w-48 md:w-56 h-32 sm:h-40 drop-shadow-[0_8px_14px_rgba(0,0,0,0.45)]">
+      <svg viewBox="0 0 220 180" class="w-full h-full overflow-visible" xmlns="http://www.w3.org/2000/svg">
+        <path transform="translate(122, 12) rotate(12)"
+          d="M36,4 L45,24 L67,27 L51,42 L55,64 L36,53 L17,64 L21,42 L5,27 L27,24 Z" fill="#b91c24" stroke="#ffffff"
+          stroke-width="5" stroke-linejoin="round" />
+        <path transform="translate(142, 86) rotate(8)"
+          d="M36,4 L45,24 L67,27 L51,42 L55,64 L36,53 L17,64 L21,42 L5,27 L27,24 Z" fill="#b91c24" stroke="#ffffff"
+          stroke-width="5" stroke-linejoin="round" />
+        <path transform="translate(56, 98) rotate(-14)"
+          d="M36,4 L45,24 L67,27 L51,42 L55,64 L36,53 L17,64 L21,42 L5,27 L27,24 Z" fill="#b91c24" stroke="#ffffff"
+          stroke-width="5" stroke-linejoin="round" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       OVERLAY TRANSISI "ROTATE YOUR PHONE / THIS VIDEO IS HORIZONTAL"
+       ============================================================ -->
+  <div id="rotate-phone-overlay" class="rotate-phone-overlay" aria-hidden="true">
+    <div class="rotate-stage-group">
+      <svg class="w-24 h-14 sm:w-28 sm:h-16 shrink-0" viewBox="0 0 112 64" fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="4" width="104" height="56" rx="8" stroke="#ffffff" stroke-width="4" />
+        <line x1="14" y1="25" x2="14" y2="39" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" />
+        <line x1="22" y1="5" x2="22" y2="59" stroke="#ffffff" stroke-width="2.2" />
+        <line x1="87" y1="5" x2="87" y2="59" stroke="#ffffff" stroke-width="2.2" />
+        <circle cx="97.5" cy="32" r="4.2" stroke="#ffffff" stroke-width="3" />
+      </svg>
+
+      <div class="w-[2px] h-24 sm:h-28 bg-white/90 shrink-0"></div>
+
+      <div class="text-white text-center font-semibold tracking-[0.14em] leading-[1.42] text-xs sm:text-sm uppercase">
+        <div>ROTATE</div>
+        <div>YOUR PHONE</div>
+        <div>THIS VIDEO IS</div>
+        <div>HORIZONTAL</div>
+      </div>
+    </div>
+    <div class="rotate-glitch-layer"></div>
+  </div>
+
+  <!-- ============================================================
+       TOMBOL KONTROL AUDIO DI SUDUT ATAS
+       ============================================================ -->
+  <div class="fixed top-3 right-3 sm:top-4 sm:right-4 z-40 flex items-center gap-2">
+    <button id="sound-toggle-btn" onclick="toggleAudio()" title="Aktifkan/Matikan Musik & Efek Suara"
+      class="bg-black/35 hover:bg-black/50 backdrop-blur-sm text-white text-xs sm:text-sm font-semibold px-3 py-2 rounded-full border border-white/25 transition flex items-center gap-1.5 shadow-md">
+      <span id="sound-icon">🔇</span>
+      <span class="hidden sm:inline" id="sound-label">Sound Off</span>
+    </button>
+  </div>
+
+  <!-- ============================================================
+       AREA UTAMA LAYAR INTERAKTIF (SCREEN 1 SAMPAI SCREEN 8)
+       ============================================================ -->
+  <main class="relative z-20 w-full h-full flex flex-col items-center justify-center px-4 sm:px-6">
+
+    <!-- SCREEN 1: INTRO SCREEN -->
+    <section id="screen-1" class="screen-enter flex flex-col items-center justify-center text-center max-w-lg w-full">
+      <h1
+        class="font-display text-3xl sm:text-5xl md:text-[52px] font-bold text-white leading-tight text-shadow-pop mb-7">
+        I have something special<br />for you
+      </h1>
+      <button type="button" onclick="goToScreen2()"
+        class="pill-btn font-display text-white text-base sm:text-lg font-semibold px-9 py-3.5 rounded-full">
+        open the gift
+      </button>
+    </section>
+
+    <!-- SCREEN 2: GAME PROMPT SCREEN -->
+    <section id="screen-2" class="hidden flex-col items-center justify-center text-center max-w-lg w-full">
+      <h2 id="prompt-text"
+        class="font-display text-3xl sm:text-5xl md:text-[50px] font-bold text-white leading-tight text-shadow-pop mb-7 min-h-[96px] sm:min-h-[120px] flex flex-col justify-center">
+        <span>Before that,</span>
+        <span id="prompt-subline" class="opacity-0 transition-opacity duration-500">start the game first!</span>
+      </h2>
+      <button type="button" id="start-game-btn" onclick="startCandleLoading()"
+        class="pill-btn font-display text-white text-base sm:text-lg font-semibold px-11 py-3.5 rounded-full opacity-0 transition-all duration-300">
+        start!
+      </button>
+    </section>
+
+    <!-- SCREEN 3: CUSTOM 5-SECOND CANDLE LOADING SCREEN -->
+    <section id="screen-3" class="hidden flex-col items-center justify-center text-center max-w-md w-full">
+      <div class="w-64 sm:w-72 md:w-80 mb-2 drop-shadow-[0_12px_20px_rgba(0,0,0,0.4)]">
+        <svg viewBox="0 0 300 225" class="w-full h-auto overflow-visible" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="150" cy="204" rx="108" ry="12" fill="rgba(45, 5, 10, 0.45)" />
+
+          <g class="tall-candle-group">
+            <line x1="95" y1="52" x2="95" y2="64" stroke="#2d1d18" stroke-width="3.5" stroke-linecap="round" />
+            <g class="tall-flame">
+              <path d="M95,18 C108,33 108,49 95,53 C82,49 82,33 95,18 Z" fill="#ff9f1c" />
+              <path d="M95,26 C103,36 103,47 95,50 C87,47 87,36 95,26 Z" fill="#ffe66d" />
+            </g>
+            <rect x="68" y="64" width="54" height="136" rx="16" fill="#fff8ee" stroke="#42211a" stroke-width="3.5" />
+            <path d="M69,86 L121,98 M69,116 L121,128 M69,146 L121,158 M69,174 L121,186" stroke="#ff7b89"
+              stroke-width="6" stroke-linecap="round" opacity="0.65" />
+            <path
+              d="M68,74 Q68,64 78,64 L112,64 Q122,64 122,74 Q118,86 112,78 Q106,90 99,78 Q91,88 84,78 Q75,86 68,74 Z"
+              fill="#ffffff" stroke="#42211a" stroke-width="2.5" stroke-linejoin="round" />
+            <path d="M84,96 L94,100" stroke="#42211a" stroke-width="3" stroke-linecap="round" />
+            <path d="M112,96 L103,100" stroke="#42211a" stroke-width="3" stroke-linecap="round" />
+            <circle cx="90" cy="107" r="4.5" fill="#42211a" />
+            <circle cx="91.5" cy="105.5" r="1.5" fill="#ffffff" />
+            <circle cx="108" cy="107" r="4.5" fill="#42211a" />
+            <circle cx="109.5" cy="105.5" r="1.5" fill="#ffffff" />
+            <ellipse cx="83" cy="117" rx="6" ry="4" fill="#ff758f" opacity="0.75" />
+            <ellipse cx="114" cy="117" rx="7" ry="5" fill="#ff758f" opacity="0.85" />
+            <circle cx="105" cy="120" r="5" fill="#ff5c77" stroke="#42211a" stroke-width="2.5" />
+          </g>
+
+          <g fill="none" stroke="#ffffff" stroke-linecap="round">
+            <path d="M124,116 Q148,104 176,105" stroke-width="3.2" class="wind-gust-1" />
+            <path d="M126,124 Q154,118 184,113" stroke-width="2.6" class="wind-gust-2" />
+            <path d="M122,132 Q146,134 172,124" stroke-width="2.2" class="wind-gust-3" />
+            <circle cx="152" cy="102" r="2.5" fill="#ffffff" class="wind-gust-1" />
+            <circle cx="166" cy="121" r="2" fill="#ffe66d" class="wind-gust-2" />
+          </g>
+
+          <g class="short-candle-group">
+            <line x1="205" y1="102" x2="205" y2="115" stroke="#2d1d18" stroke-width="3.5" stroke-linecap="round" />
+            <g class="short-flame">
+              <path d="M205,72 C217,85 217,99 205,103 C193,99 193,85 205,72 Z" fill="#ff9f1c" />
+              <path d="M205,79 C212,88 212,98 205,100 C198,98 198,88 205,79 Z" fill="#ffe66d" />
+            </g>
+            <rect x="175" y="115" width="60" height="85" rx="18" fill="#d8f3ff" stroke="#42211a" stroke-width="3.5" />
+            <circle cx="188" cy="176" r="3.5" fill="#72c2e8" />
+            <circle cx="205" cy="184" r="3.5" fill="#72c2e8" />
+            <circle cx="222" cy="175" r="3.5" fill="#72c2e8" />
+            <path
+              d="M175,125 Q175,115 186,115 L224,115 Q235,115 235,125 Q229,136 222,128 Q214,138 205,128 Q196,138 188,128 Q181,136 175,125 Z"
+              fill="#ffffff" stroke="#42211a" stroke-width="2.5" stroke-linejoin="round" />
+            <g class="short-eyes-open">
+              <circle cx="193" cy="148" r="4.5" fill="#42211a" />
+              <circle cx="191.5" cy="146.5" r="1.5" fill="#ffffff" />
+              <circle cx="217" cy="148" r="4.5" fill="#42211a" />
+              <circle cx="215.5" cy="146.5" r="1.5" fill="#ffffff" />
+            </g>
+            <g class="short-eyes-closed" fill="none" stroke="#42211a" stroke-width="3.4" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="187,143 196,148 187,153" />
+              <polyline points="223,143 214,148 223,153" />
+            </g>
+            <ellipse cx="185" cy="157" rx="5.5" ry="3.5" fill="#ff758f" opacity="0.8" />
+            <ellipse cx="225" cy="157" rx="5.5" ry="3.5" fill="#ff758f" opacity="0.8" />
+            <path d="M200,159 Q205,155 210,159 Q205,164 200,159 Z" fill="#ff5c77" stroke="#42211a" stroke-width="2" />
+          </g>
+        </svg>
+      </div>
+
+      <h3 class="font-display text-3xl sm:text-4xl font-bold text-white text-shadow-pop mb-1">
+        loading...
+      </h3>
+      <p id="loading-percent" class="font-display text-xl sm:text-2xl font-bold text-[#ffcf40] text-shadow-pop mb-3">
+        0%
+      </p>
+
+      <div class="w-48 sm:w-56 h-2.5 bg-black/35 rounded-full overflow-hidden border border-white/20 p-0.5">
+        <div id="loading-bar-fill"
+          class="h-full w-0 bg-gradient-to-r from-[#ffcf40] to-[#ff7b89] rounded-full transition-all duration-75"></div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: MINI-GAME ("Catch The spider!!") -->
+    <section id="screen-4" class="hidden w-full h-full flex-col items-center justify-between py-12 sm:py-14">
+      <div class="text-center z-20 pointer-events-none mt-2">
+        <h2 class="font-display text-3xl sm:text-5xl font-bold text-white text-shadow-pop mb-2">
+          Catch The spider!!
+        </h2>
+        <div class="flex items-center justify-center gap-3 text-lg sm:text-xl font-bold">
+          <span class="text-[#ff85a1] tracking-widest drop-shadow text-xl sm:text-2xl">♥ ♥ ♥</span>
+          <span id="game-score-text" class="font-display text-white text-shadow-pop">
+            Score: 0 / 100
+          </span>
+        </div>
+      </div>
+
+      <div id="game-arena" class="relative w-full flex-1 my-2">
+        <button id="game-spider" type="button" aria-label="Catch the spider" onpointerdown="catchSpider(event)"
+          style="left: 45%; top: 45%;">
+          <svg viewBox="0 0 64 64" class="w-full h-full overflow-visible" xmlns="http://www.w3.org/2000/svg">
+            <g class="spider-legs" stroke="#18181b" stroke-width="3.5" stroke-linecap="round" fill="none">
+              <path d="M24,26 L10,16 L4,24" />
+              <path d="M22,32 L6,28 L2,38" />
+              <path d="M22,38 L6,42 L4,52" />
+              <path d="M25,43 L12,52 L10,60" />
+              <path d="M40,26 L54,16 L60,24" />
+              <path d="M42,32 L58,28 L62,38" />
+              <path d="M42,38 L58,42 L60,52" />
+              <path d="M39,43 L52,52 L54,60" />
+            </g>
+            <ellipse cx="32" cy="38" rx="12" ry="14" fill="#18181b" stroke="#ffffff" stroke-width="1.5" />
+            <circle cx="32" cy="22" r="8" fill="#18181b" stroke="#ffffff" stroke-width="1.5" />
+            <circle cx="29" cy="20" r="2.2" fill="#ffffff" />
+            <circle cx="35" cy="20" r="2.2" fill="#ffffff" />
+            <circle cx="29" cy="20" r="1" fill="#e11d48" />
+            <circle cx="35" cy="20" r="1" fill="#e11d48" />
+          </svg>
+        </button>
+
+        <div id="fx-layer" class="pointer-events-none absolute inset-0 overflow-hidden"></div>
+      </div>
+
+      <div id="game-win-panel" class="hidden flex-col items-center text-center z-30 mb-8 sm:mb-10 screen-enter">
+        <p class="font-display text-xl sm:text-2xl font-bold text-white text-shadow-pop mb-3">
+          You caught them all!
+        </p>
+        <button type="button" onclick="triggerRotateTransition()"
+          class="pill-btn font-display text-white text-base sm:text-lg font-semibold px-9 py-3 rounded-full">
+          buka hadiah
+        </button>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ALUR 4 HALAMAN TIRAI BELUDRU MERAH + DARK BROWSER + SPIDER-MAN
+         ============================================================ -->
+    <section id="curtain-showcase"
+      class="hidden fixed inset-0 z-30 velvet-curtain-bg flex-col items-center justify-between overflow-hidden">
+      <svg class="pointer-events-none fixed top-8 left-0 w-24 sm:w-32 h-24 sm:h-32 text-white/35 z-10"
+        viewBox="0 0 120 120" fill="none">
+        <path d="M0,0 L110,18 M0,0 L95,62 M0,0 L58,102 M0,0 L16,115" stroke="currentColor" stroke-width="1.5" />
+        <path d="M28,0 Q25,25 0,30 M56,0 Q50,50 0,60 M84,0 Q75,75 0,90" stroke="currentColor" stroke-width="1.5"
+          fill="none" />
+      </svg>
+
+      <div
+        class="pointer-events-none fixed bottom-3 right-3 sm:bottom-5 sm:right-5 w-12 sm:w-16 opacity-90 z-10 drop-shadow-[0_6px_12px_rgba(0,0,0,0.65)]">
+        <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="40" r="34" fill="#991b1b" stroke="#ffffff" stroke-width="3" />
+          <path d="M12,40 Q40,28 68,40 M40,8 L40,72 M18,18 L62,62 M62,18 L18,62" stroke="#18181b" stroke-width="1.5"
+            opacity="0.55" />
+          <path d="M21,39 C21,29 35,31 35,41 C35,46 21,46 21,39 Z" fill="#ffffff" stroke="#18181b" stroke-width="2.2" />
+          <path d="M59,39 C59,29 45,31 45,41 C45,46 59,46 59,39 Z" fill="#ffffff" stroke="#18181b" stroke-width="2.2" />
+        </svg>
+      </div>
+
+      <header class="w-full max-w-4xl mx-auto px-3 sm:px-6 pt-3 sm:pt-4 z-20 shrink-0">
+        <div
+          class="bg-[#18181c]/95 backdrop-blur-md border border-white/15 rounded-t-xl rounded-b-lg px-3 sm:px-4 py-2 flex items-center justify-between gap-3 shadow-[0_8px_24px_rgba(0,0,0,0.6)]">
+          <div class="flex items-center gap-1.5 shrink-0">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#ff5f56]"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-[#27c93f]"></span>
+          </div>
+
+          <div
+            class="flex-1 max-w-md bg-[#27272d] border border-white/10 rounded-full px-3.5 py-1 flex items-center justify-between text-[11px] sm:text-xs text-zinc-300">
+            <span class="truncate">🕷️ spidey-birthday.gift/sweet-sixteen</span>
+            <span class="text-rose-400 ml-2 shrink-0">♥</span>
+          </div>
+
+          <span id="curtain-step-badge" class="text-[11px] font-semibold text-zinc-400 shrink-0">1 / 4</span>
+        </div>
+      </header>
+
+      <div
+        class="relative flex-1 w-full max-w-4xl mx-auto px-3 sm:px-6 pt-0 pb-2 flex items-start justify-center z-20 overflow-y-auto">
+
+        <!-- BAGIAN 1: HERO GREETING ("16" + Foto Topi Pesta + "Happy Birthday" + "Next") -->
+        <div id="curtain-page-1"
+          class="screen-enter w-full my-auto flex flex-col items-center justify-center text-center pt-16 sm:pt-20 pb-2">
+          <div class="flex items-center justify-center gap-1 sm:gap-2 mb-1">
+            <span
+              class="font-display text-6xl sm:text-8xl md:text-[96px] font-bold text-white leading-none drop-shadow-[0_8px_18px_rgba(0,0,0,0.65)]">
+              1
+            </span>
+
+            <div class="relative w-20 h-20 sm:w-28 sm:h-28 md:w-32 md:h-32 flex items-center justify-center">
+              <svg class="w-10 h-11 sm:w-12 sm:h-14 absolute -top-6 sm:-top-7 z-20 drop-shadow" viewBox="0 0 60 68"
+                xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="7" r="6" fill="#fde047" stroke="#854d0e" stroke-width="2" />
+                <polygon points="30,11 10,56 50,56" fill="#facc15" stroke="#854d0e" stroke-width="2.2"
+                  stroke-linejoin="round" />
+                <line x1="21" y1="32" x2="39" y2="32" stroke="#dc2626" stroke-width="3" />
+                <line x1="16" y1="45" x2="44" y2="45" stroke="#2563eb" stroke-width="3" />
+              </svg>
+
+              <div
+                class="w-16 h-16 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full overflow-hidden border-4 border-white shadow-[0_8px_22px_rgba(0,0,0,0.65)] bg-rose-950">
+                <img src="padil.jpeg" onerror="this.src='https://placehold.co/240x240/991b1b/ffffff?text=16th+★'"
+                  alt="Foto Ulang Tahun ke-16" class="w-full h-full object-cover" />
+              </div>
+            </div>
+
+            <span
+              class="font-display text-6xl sm:text-8xl md:text-[96px] font-bold text-white leading-none drop-shadow-[0_8px_18px_rgba(0,0,0,0.65)]">
+              6
+            </span>
+          </div>
+
+          <h2
+            class="font-script text-5xl sm:text-7xl md:text-[78px] text-white leading-none drop-shadow-[0_6px_16px_rgba(0,0,0,0.7)] mb-2">
+            Happy Birthday
+          </h2>
+          <p class="font-display text-xs sm:text-sm uppercase tracking-[0.22em] text-amber-200/95 mb-5 drop-shadow">
+            Sweet Sixteen • 16th Birthday Edition
+          </p>
+
+          <button type="button" onclick="goToCurtainPage(2)"
+            class="curtain-pill-btn font-display text-white text-sm sm:text-base font-semibold px-8 py-2.5 rounded-full">
+            Next
+          </button>
+        </div>
+
+        <!-- BAGIAN 2: BUKU BINDER / DIARY DUA HALAMAN ("16" & "Favorite person") -->
+        <div id="curtain-page-2" class="hidden w-full flex-col items-center justify-center my-auto pt-12 sm:pt-16 pb-3">
+          <div
+            class="binder-book relative w-full max-w-2xl rounded-xl sm:rounded-2xl grid grid-cols-2 min-h-[285px] sm:min-h-[325px] mb-3">
+            <div class="absolute left-1/2 top-11 -translate-x-1/2 flex flex-col gap-36 z-20 pointer-events-none">
+              <div class="binder-ring"></div>
+              <div class="binder-ring"></div>
+            </div>
+
+            <div
+              class="p-4 sm:p-7 pr-5 sm:pr-8 border-r border-stone-300/80 text-stone-800 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <span class="font-display text-3xl sm:text-5xl font-bold text-[#881b22]">16</span>
+                  <svg class="w-8 h-8 sm:w-10 sm:h-10" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24,5 C28,9 28,13 24,14 C20,13 20,9 24,5 Z" fill="#f59e0b" />
+                    <rect x="21" y="14" width="6" height="9" rx="2" fill="#fb7185" />
+                    <path d="M12,26 Q12,21 24,21 Q36,21 36,26 L33,41 Q33,43 24,43 Q15,43 15,41 Z" fill="#fde68a"
+                      stroke="#78350f" stroke-width="1.8" />
+                  </svg>
+                </div>
+                <p id="binder-letter-text"
+                  class="text-[11px] sm:text-xs md:text-sm leading-relaxed text-stone-700 font-medium"></p>
+              </div>
+              <p class="text-[10px] sm:text-xs font-script text-2xl text-[#881b22] mt-2">
+                Happy Sweet Sixteen &amp; spidey luck 🕸️
+              </p>
+            </div>
+
+            <div class="p-4 sm:p-7 pl-5 sm:pl-8 text-stone-800 flex flex-col items-center justify-center relative">
+              <span class="font-script text-xl sm:text-2xl text-[#881b22] mb-2">
+                Favorite person
+              </span>
+
+              <button type="button" onclick="document.getElementById('favorite-photo-input').click()"
+                title="Klik untuk memilih foto dari perangkat"
+                class="polaroid-card rotate-[3deg] hover:rotate-0 transition-transform duration-200 w-32 sm:w-44 cursor-pointer group">
+                <div class="w-full aspect-square overflow-hidden bg-stone-200 rounded-sm">
+                  <img id="favorite-person-img" src="padil2.jpeg"
+                    onerror="this.src='https://placehold.co/320x320/7f1d1d/fef2f2?text=Favorite+Person'"
+                    alt="Favorite person"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                </div>
+                <p class="font-script text-lg sm:text-xl text-stone-800 text-center mt-1.5 leading-none">
+                  I Love You! PRENKK
+                </p>
+              </button>
+            </div>
+          </div>
+
+          <button type="button" onclick="goToCurtainPage(3)"
+            class="curtain-pill-btn font-display text-white text-sm sm:text-base font-semibold px-8 py-2.5 rounded-full">
+            Next
+          </button>
+        </div>
+
+        <!-- BAGIAN 3: GALERI FOTO POLAROID "Memories" -->
+        <div id="curtain-page-3" class="hidden w-full flex-col items-center justify-center my-auto pt-3 sm:pt-5 pb-2">
+          <h2 class="font-script text-4xl sm:text-5xl text-white drop-shadow-[0_5px_14px_rgba(0,0,0,0.7)] leading-none mt-0 mb-2">
+            Memories
+          </h2>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3.5 max-w-xl w-full mb-2.5 px-2">
+            <div class="polaroid-card -rotate-3 hover:rotate-0 transition-transform relative">
+              <span class="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-rose-200/90 text-rose-900 text-[10px] font-bold px-2 py-0.5 rounded shadow">20 ♥</span>
+              <div class="aspect-square w-full overflow-hidden rounded-sm bg-stone-200">
+                <img
+                  src="memori1.jpeg"
+                  onerror="this.src='https://placehold.co/260x260/881337/fff1f2?text=Memory+1'"
+                  alt="Memory 1"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            <div class="polaroid-card rotate-2 hover:rotate-0 transition-transform relative">
+              <span class="absolute -top-2.5 right-3 bg-amber-200 text-amber-900 text-[10px] font-bold px-2 py-0.5 rounded shadow">★ 20</span>
+              <div class="aspect-square w-full overflow-hidden rounded-sm bg-stone-200">
+                <img
+                  src="memori2.jpeg"
+                  onerror="this.src='https://placehold.co/260x260/9f1239/fff1f2?text=Memory+2'"
+                  alt="Memory 2"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            <div class="polaroid-card -rotate-2 hover:rotate-0 transition-transform relative">
+              <span class="absolute -top-2.5 left-3 bg-sky-200 text-sky-900 text-[10px] font-bold px-2 py-0.5 rounded shadow">🕸️</span>
+              <div class="aspect-square w-full overflow-hidden rounded-sm bg-stone-200">
+                <img
+                  src="memori3.jpeg"
+                  onerror="this.src='https://placehold.co/260x260/1e3a8a/eff6ff?text=Memory+3'"
+                  alt="Memory 3"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            <div class="polaroid-card rotate-3 hover:rotate-0 transition-transform relative">
+              <span class="absolute -top-2.5 right-2 bg-pink-200 text-pink-900 text-[10px] font-bold px-2 py-0.5 rounded shadow">♥</span>
+              <div class="aspect-square w-full overflow-hidden rounded-sm bg-stone-200">
+                <img
+                  src="memori4.jpeg"
+                  onerror="this.src='https://placehold.co/260x260/701a75/fdf4ff?text=Memory+4'"
+                  alt="Memory 4"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            <div class="polaroid-card -rotate-2 hover:rotate-0 transition-transform relative">
+              <span class="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-amber-200 text-amber-900 text-[10px] font-bold px-2 py-0.5 rounded shadow">16 ★</span>
+              <div class="aspect-square w-full overflow-hidden rounded-sm bg-stone-200">
+                <img
+                  src="memori5.jpeg"
+                  onerror="this.src='https://placehold.co/260x260/b91c1c/fef2f2?text=Memory+5'"
+                  alt="Memory 5"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            <div class="polaroid-card rotate-2 hover:rotate-0 transition-transform relative">
+              <span class="absolute -top-2.5 right-3 bg-rose-200/90 text-rose-900 text-[10px] font-bold px-2 py-0.5 rounded shadow">🕷️ ♥</span>
+              <div class="aspect-square w-full overflow-hidden rounded-sm bg-stone-200">
+                <img
+                  src="memori6.jpeg"
+                  onerror="this.src='https://placehold.co/260x260/1d4ed8/eff6ff?text=Memory+6'"
+                  alt="Memory 6"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onclick="goToCurtainPage(4)"
+            class="curtain-pill-btn font-display text-white text-sm sm:text-base font-semibold px-8 py-2.5 rounded-full"
+          >
+            Next
+          </button>
+        </div>
+
+        <!-- BAGIAN 4: MOMEN VIDEO BIOSKOP "Video Moments" -->
+        <div id="curtain-page-4" class="hidden w-full flex-col items-center justify-center my-auto py-2">
+          <div class="flex items-center justify-center gap-2 mb-1.5">
+            <span class="text-amber-300 text-sm sm:text-base">🎬</span>
+            <h2 class="font-script text-3xl sm:text-5xl text-white drop-shadow-[0_5px_14px_rgba(0,0,0,0.75)]">
+              Video Moments
+            </h2>
+            <span
+              class="text-rose-400 text-[11px] sm:text-xs font-display uppercase tracking-widest bg-black/45 border border-white/15 px-2.5 py-0.5 rounded-full">
+              Cinema Hall
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-2xl bg-gradient-to-b from-[#171215] via-[#0e0c0f] to-[#09080a] border border-amber-200/20 rounded-2xl p-2.5 sm:p-3.5 shadow-[0_20px_45px_rgba(0,0,0,0.85)] mb-2.5">
+            <div class="flex items-center justify-between gap-2 pb-1.5 mb-2 border-b border-white/10">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="text-xs sm:text-sm font-display font-bold text-amber-300 shrink-0" id="cinema-reel-badge">
+                  REEL 01 / 03
+                </span>
+                <span class="text-xs text-zinc-300 truncate" id="cinema-reel-title">
+                  Sweet Sixteen Opening Moment
+                </span>
+              </div>
+              <span class="text-[10px] sm:text-[11px] text-amber-200/80 font-medium shrink-0">
+                Pilih video untuk diputar 🍿
+              </span>
+            </div>
+
+            <div
+              class="relative w-full aspect-video max-h-[165px] sm:max-h-[210px] rounded-xl overflow-hidden bg-black border-2 border-amber-500/25 shadow-[inset_0_0_35px_rgba(0,0,0,0.95)] flex items-center justify-center">
+              <svg class="pointer-events-none absolute top-0 right-0 w-16 h-16 text-white/15 z-10" viewBox="0 0 80 80"
+                fill="none">
+                <path d="M80,0 L12,12 M80,0 L28,44 M80,0 L56,68" stroke="currentColor" stroke-width="1.2" />
+                <path d="M62,0 Q64,18 80,20 M44,0 Q48,36 80,40" stroke="currentColor" stroke-width="1.2" fill="none" />
+              </svg>
+
+              <video id="cinema-video-player" playsinline preload="metadata"
+                class="hidden w-full h-full object-contain bg-black z-10 cursor-pointer"
+                onclick="toggleCinemaPlayPause()" ontimeupdate="updateCinemaProgress()"
+                onloadedmetadata="updateCinemaProgress()" onended="handleCinemaVideoEnded()"></video>
+
+              <div id="cinema-empty-state"
+                class="relative z-10 flex flex-col items-center justify-center text-center px-4 py-2">
+                <div
+                  class="w-9 h-9 rounded-full bg-rose-950/80 border border-amber-300/30 flex items-center justify-center text-lg mb-1.5 shadow-inner">
+                  🎞️
+                </div>
+                <p id="cinema-empty-title" class="font-display text-sm sm:text-base font-bold text-amber-100">
+                  Video pada reel ini belum tersedia
+                </p>
+                <p class="text-[11px] sm:text-xs text-zinc-400 max-w-md mt-0.5 mb-2">
+                  Silakan pilih reel lain di bawah atau tekan skip untuk menonton video berikutnya.
+                </p>
+                <button type="button" onclick="skipCinemaReel(1)"
+                  class="bg-rose-700 hover:bg-rose-600 text-white text-xs font-semibold px-4 py-1 rounded-full border border-white/20 transition cursor-pointer">
+                  Skip ke Video Berikutnya ⏭
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-2 flex flex-col gap-1.5">
+              <div class="flex items-center gap-2.5 text-[11px] font-mono text-zinc-300">
+                <span id="cinema-current-time">0:00</span>
+                <div onclick="seekCinemaVideo(event)"
+                  class="flex-1 h-2 bg-zinc-800 rounded-full overflow-hidden cursor-pointer border border-white/10">
+                  <div id="cinema-progress-fill"
+                    class="h-full w-0 bg-gradient-to-r from-rose-500 to-amber-400 transition-all duration-100"></div>
+                </div>
+                <span id="cinema-duration-time">0:00</span>
+              </div>
+
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <button type="button" onclick="skipCinemaReel(-1)" title="Video Sebelumnya"
+                    class="px-2.5 py-1 rounded-lg bg-zinc-800/90 hover:bg-zinc-700 text-white text-xs font-semibold border border-white/15 transition cursor-pointer">
+                    ⏮ Prev
+                  </button>
+
+                  <button id="cinema-play-btn" type="button" onclick="toggleCinemaPlayPause()"
+                    class="px-4 py-1 rounded-lg bg-rose-600 hover:bg-rose-500 disabled:opacity-40 disabled:cursor-not-allowed text-white text-xs sm:text-sm font-bold shadow transition cursor-pointer flex items-center gap-1.5">
+                    <span id="cinema-play-icon">▶</span>
+                    <span id="cinema-play-label">Play</span>
+                  </button>
+
+                  <button type="button" onclick="skipCinemaReel(1)" title="Skip ke Video Berikutnya"
+                    class="px-2.5 py-1 rounded-lg bg-zinc-800/90 hover:bg-zinc-700 text-white text-xs font-semibold border border-white/15 transition cursor-pointer">
+                    Skip ⏭
+                  </button>
+                </div>
+
+                <button id="cinema-mute-btn" type="button" onclick="toggleCinemaMute()" title="Mute / Unmute Video"
+                  class="px-3 py-1 rounded-lg bg-zinc-800/90 hover:bg-zinc-700 text-white text-xs font-semibold border border-white/15 transition cursor-pointer flex items-center gap-1">
+                  <span id="cinema-mute-icon">🔊</span>
+                  <span class="hidden sm:inline" id="cinema-mute-label">Audio</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-2 pt-2 border-t border-white/10">
+              <div id="cinema-reel-tabs" class="grid grid-cols-1 sm:grid-cols-3 gap-1.5"></div>
+            </div>
+          </div>
+
+          <button type="button" onclick="endCurtainFlow()"
+            class="curtain-pill-btn font-display text-white text-sm sm:text-base font-semibold px-10 py-2.5 rounded-full shrink-0 border-2 border-amber-300/60 shadow-[0_6px_20px_rgba(0,0,0,0.75)]">
+            End • Kembali ke Awal
+          </button>
+        </div>
+
+      </div>
+
+      <footer class="w-full text-center py-2 text-[11px] text-white/50 z-20 shrink-0">
+        Happy 16th Birthday • Made with ♥ &amp; Spider-Man vibes
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       JAVASCRIPT: LOGIKA LAYAR, TRANSISI ROTATE, LOADING 5 DETIK, GAME, & AUDIO
+       ============================================================ -->
+  <script>
+    const BINDER_LETTER =
+      "HBD🙄 selamat nambah umur walaupun masi tuan gueh, selamat yaa udah berhasil bertahan hidup sampai sejauh ini dengan segala tingkah absurd dan kelakuan yang NYEBELINN itu. semoga di umur yang sekarang makin banyak hal baik yang dateng, makin dilancarkan segala urusannya, apa yang lagi diusahain bisa tercapai satu-satu, dan pastinya selalu dikasih kesehatan dan kebahagiaan.jujur ak bersyukur banget waktu itu di ajakin zara join pois ini, kalo ak ga ikut join pois ini ak ga akan bisa kenal sama manusia kayak kamu, kadang seru, kadang ngeselin, kadang pengen cubit ginjalny, kadang pengen bakar rumany juga. ak seneng banget bisa mabar, ngobrol, bercanda sama kamu. itu hal yang seru di tengah dunia ku yang sibuk ini, makasi juga uda mw selalu dengerin cerita' ku. TAPI AK MASI KESEL YA SAMA KAMUU HMPHH SLOWRES BET HERAN, BENCIII. tapi ya gimana, walaupun nyebelin, kamu tetep jadi salah satu orang yang cukup menyenangkan buat diajak ngobrol dan bercanda.jangan jadi orang yang gampang nyerah, walaupun ak gtw dunia kamu gimana, kamu juga ga pernah cerita sama ak, tapi tetep jadi diri sendiri. kalo mw cerita aja ya ak dengerin kok. trus TOLONG sifat nyebelinny dikurangin dikit aja. semoga tahun ini  dan tahun kedepanny jadi tahun yang lebih baik dari sebelumnya, lebih banyak ketawa daripada sedihny, lebih banyak keberuntungan daripada kesialanny.pokoknya panjang umur, sehat selalu, jangan lupa bahagia, dan semoga semua doa baik yang belum sempat lu ceritain bisa satu-satu jadi kenyataan. kalo MISAL kita uda asing jangan lupain orang imut ini yaa👅🫰🤍";
+
+    // ============================================================
+    // PENGATURAN MUSIK LATAR / SOUND DARI KAMU SENDIRI
+    // Ubah 'bgm.mp3' menjadi nama file lagumu sendiri (contoh: 'lagu-ultah.mp3')
+    // dan letakkan file lagunya di folder yang sama dengan file HTML ini.
+    // ============================================================
+    const CUSTOM_BGM_URL = 'hannah.mp3'; // <-- GANTI NAMA FILE / URL LAGU KAMU DI SINI
+    const CUSTOM_BGM_VOLUME = 0.45;  // <-- ATUR VOLUME (0.0 sampai 1.0)
+    let bgmAudio = null;
+
+    // Daftar Reel Video Bioskop (opsional: isi `src` dengan URL/file video .mp4 bila ingin menayangkan video)
+    const CINEMA_REELS = [
+      {
+        id: 'reel-1',
+        badge: 'REEL 01 / 03',
+        title: 'Sweet Sixteen Opening Moment',
+        shortLabel: 'amjay • lucu',
+        src: 'video1.mp4'
+      },
+      {
+        id: 'reel-2',
+        badge: 'REEL 02 / 03',
+        title: 'Spider-Verse Memories Cut',
+        shortLabel: 'slebew • yuyur mabar sm u seru bft',
+        src: 'video2.mp4'
+      },
+      {
+        id: 'reel-3',
+        badge: 'REEL 03 / 03',
+        title: 'Birthday Wish Finale',
+        shortLabel: 'rawrr • ngobrol sama kamu juga seru walaupun nyebelin',
+        src: 'video3.mp4'
+      }
+    ];
+
+    let currentScreen = 1;
+    let currentCurtainPage = 1;
+    let score = 0;
+    const TARGET_SCORE = 100;
+    const SCORE_PER_CATCH = 10;
+    let isTransitioning = false;
+    let loadingInterval = null;
+    let letterInterval = null;
+    let currentReelIndex = 0;
+
+    // ============================================================
+    // AUDIO SYNTHESIZER & CUSTOM BGM PLAYER
+    // ============================================================
+    let audioCtx = null;
+    let isSoundEnabled = false;
+
+    function ensureAudioContext() {
+      try {
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (AudioContextClass) {
+            audioCtx = new AudioContextClass();
+          }
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => { });
+        }
+      } catch (err) {
+        console.warn('AudioContext tidak tersedia:', err);
+      }
+    }
+
+    function ensureBgmAudio() {
+      if (!CUSTOM_BGM_URL) return null;
+      try {
+        if (!bgmAudio) {
+          bgmAudio = new Audio(CUSTOM_BGM_URL);
+          bgmAudio.loop = true;
+          bgmAudio.volume = Math.max(0, Math.min(1, CUSTOM_BGM_VOLUME));
+          bgmAudio.preload = 'auto';
+        }
+        return bgmAudio;
+      } catch (err) {
+        console.warn('Gagal memuat audio latar:', err);
+        return null;
+      }
+    }
+
+    function isCinemaVideoPlaying() {
+      const videoEl = document.getElementById('cinema-video-player');
+      return Boolean(videoEl && !videoEl.classList.contains('hidden') && !videoEl.paused);
+    }
+
+    function startCustomBgm() {
+      if (!isSoundEnabled || !CUSTOM_BGM_URL || isCinemaVideoPlaying()) return;
+      const audio = ensureBgmAudio();
+      if (!audio) return;
+      audio.volume = Math.max(0, Math.min(1, CUSTOM_BGM_VOLUME));
+      audio.play().catch(() => { });
+    }
+
+    function pauseCustomBgm() {
+      if (bgmAudio && !bgmAudio.paused) {
+        bgmAudio.pause();
+      }
+    }
+
+    function updateSoundButtonUI() {
+      const icon = document.getElementById('sound-icon');
+      const label = document.getElementById('sound-label');
+      if (isSoundEnabled) {
+        icon.textContent = '🔊';
+        label.textContent = 'Sound On';
+      } else {
+        icon.textContent = '🔇';
+        label.textContent = 'Sound Off';
+      }
+    }
+
+    function toggleAudio() {
+      isSoundEnabled = !isSoundEnabled;
+      updateSoundButtonUI();
+
+      if (isSoundEnabled) {
+        ensureAudioContext();
+        startCustomBgm();
+        playPopSound(640, 0.08);
+      } else {
+        pauseCustomBgm();
+      }
+    }
+
+    function playPopSound(freq = 540, duration = 0.09) {
+      if (!isSoundEnabled) return;
+      ensureAudioContext();
+      if (!audioCtx) return;
+
+      try {
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+        osc.frequency.exponentialRampToValueAtTime(freq * 1.45, now + duration);
+
+        gain.gain.setValueAtTime(0.14, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start(now);
+        osc.stop(now + duration);
+      } catch (err) {
+        // Abaikan error audio pada browser ketat
+      }
+    }
+
+    function playWinFanfare() {
+      if (!isSoundEnabled) return;
+      ensureAudioContext();
+      if (!audioCtx) return;
+
+      const notes = [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((freq, idx) => {
+        setTimeout(() => playPopSound(freq, 0.16), idx * 95);
+      });
+    }
+
+    // ============================================================
+    // NAVIGASI LAYAR UTAMA (SCREEN 1 - 4 & CURTAIN SHOWCASE)
+    // ============================================================
+    function showScreen(screenNumber) {
+      currentScreen = screenNumber;
+      const screens = ['screen-1', 'screen-2', 'screen-3', 'screen-4'];
+      screens.forEach((id, index) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (index + 1 === screenNumber) {
+          el.classList.remove('hidden');
+          el.classList.add('flex', 'screen-enter');
+        } else {
+          el.classList.add('hidden');
+          el.classList.remove('flex', 'screen-enter');
+        }
+      });
+
+      const decor = document.getElementById('scrapbook-decorations');
+      if (decor) {
+        decor.style.display = screenNumber <= 4 ? 'block' : 'none';
+      }
+    }
+
+    function goToScreen2() {
+      if (isTransitioning) return;
+      if (!isSoundEnabled) {
+        isSoundEnabled = true;
+        updateSoundButtonUI();
+      }
+      ensureAudioContext();
+      startCustomBgm();
+      playPopSound(520, 0.09);
+      showScreen(2);
+
+      const subline = document.getElementById('prompt-subline');
+      const startBtn = document.getElementById('start-game-btn');
+      subline.classList.remove('opacity-100');
+      subline.classList.add('opacity-0');
+      startBtn.classList.remove('opacity-100');
+      startBtn.classList.add('opacity-0');
+
+      setTimeout(() => {
+        subline.classList.remove('opacity-0');
+        subline.classList.add('opacity-100');
+        playPopSound(620, 0.08);
+      }, 650);
+
+      setTimeout(() => {
+        startBtn.classList.remove('opacity-0');
+        startBtn.classList.add('opacity-100');
+      }, 1150);
+    }
+
+    // ============================================================
+    // SCREEN 3: LOADING 5 DETIK DENGAN 2 LILIN INTERAKTIF
+    // ============================================================
+    function startCandleLoading() {
+      if (isTransitioning) return;
+      playPopSound(580, 0.09);
+      showScreen(3);
+
+      const percentEl = document.getElementById('loading-percent');
+      const barFillEl = document.getElementById('loading-bar-fill');
+
+      let progress = 0;
+      percentEl.textContent = '0%';
+      barFillEl.style.width = '0%';
+
+      if (loadingInterval) {
+        clearInterval(loadingInterval);
+      }
+
+      const totalDurationMs = 5000;
+      const tickMs = 50;
+      const stepIncrement = 100 / (totalDurationMs / tickMs);
+
+      loadingInterval = setInterval(() => {
+        progress += stepIncrement;
+        if (progress >= 100) {
+          progress = 100;
+          clearInterval(loadingInterval);
+          loadingInterval = null;
+          percentEl.textContent = '100%';
+          barFillEl.style.width = '100%';
+
+          setTimeout(() => {
+            initMiniGame();
+            showScreen(4);
+          }, 260);
+          return;
+        }
+
+        const displayPercent = Math.floor(progress);
+        percentEl.textContent = `${displayPercent}%`;
+        barFillEl.style.width = `${progress}%`;
+      }, tickMs);
+    }
+
+    // ============================================================
+    // SCREEN 4: MINI-GAME ("Catch The spider!!")
+    // ============================================================
+    function initMiniGame() {
+      score = 0;
+      updateScoreDisplay();
+      document.getElementById('game-win-panel').classList.add('hidden');
+      document.getElementById('game-win-panel').classList.remove('flex');
+
+      const spider = document.getElementById('game-spider');
+      spider.style.display = 'block';
+      spider.style.pointerEvents = 'auto';
+      placeSpiderRandomly(false);
+    }
+
+    function updateScoreDisplay() {
+      document.getElementById('game-score-text').textContent = `Score: ${score} / ${TARGET_SCORE}`;
+    }
+
+    function placeSpiderRandomly(smooth = true) {
+      const arena = document.getElementById('game-arena');
+      const spider = document.getElementById('game-spider');
+      if (!arena || !spider) return;
+
+      const rect = arena.getBoundingClientRect();
+      const spiderSize = spider.offsetWidth || 56;
+      const padX = 24;
+      const padTop = 16;
+      const padBottom = 88;
+
+      const maxX = Math.max(padX, rect.width - spiderSize - padX);
+      const maxY = Math.max(padTop, rect.height - spiderSize - padBottom);
+
+      const nextX = padX + Math.random() * (maxX - padX);
+      const nextY = padTop + Math.random() * (maxY - padTop);
+
+      spider.style.transition = smooth
+        ? 'left 0.16s cubic-bezier(0.22, 1, 0.36, 1), top 0.16s cubic-bezier(0.22, 1, 0.36, 1), transform 0.08s ease'
+        : 'none';
+      spider.style.left = `${nextX}px`;
+      spider.style.top = `${nextY}px`;
+    }
+
+    function catchSpider(event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      if (score >= TARGET_SCORE) return;
+
+      score = Math.min(TARGET_SCORE, score + SCORE_PER_CATCH);
+      updateScoreDisplay();
+      playPopSound(660 + score * 4, 0.08);
+
+      const spider = document.getElementById('game-spider');
+      const fxLayer = document.getElementById('fx-layer');
+      const x = parseFloat(spider.style.left) || 100;
+      const y = parseFloat(spider.style.top) || 100;
+
+      spawnCatchEffect(fxLayer, x + 28, y + 28);
+
+      if (score >= TARGET_SCORE) {
+        spider.style.pointerEvents = 'none';
+        spider.style.display = 'none';
+        playWinFanfare();
+
+        const winPanel = document.getElementById('game-win-panel');
+        winPanel.classList.remove('hidden');
+        winPanel.classList.add('flex');
+      } else {
+        placeSpiderRandomly(true);
+      }
+    }
+
+    function spawnCatchEffect(container, cx, cy) {
+      if (!container) return;
+
+      const popText = document.createElement('div');
+      popText.textContent = `+${SCORE_PER_CATCH} 🕸️`;
+      popText.className = 'font-display text-lg sm:text-xl font-bold text-[#ffcf40] absolute pointer-events-none';
+      popText.style.left = `${cx - 20}px`;
+      popText.style.top = `${cy - 18}px`;
+      popText.style.textShadow = '0 2px 6px rgba(0,0,0,0.6)';
+      popText.style.transition = 'transform 0.55s ease-out, opacity 0.55s ease-out';
+      container.appendChild(popText);
+
+      requestAnimationFrame(() => {
+        popText.style.transform = 'translateY(-36px) scale(1.15)';
+        popText.style.opacity = '0';
+      });
+
+      setTimeout(() => popText.remove(), 580);
+    }
+
+    // ============================================================
+    // TRANSISI "ROTATE YOUR PHONE / THIS VIDEO IS HORIZONTAL" (3 DETIK)
+    // ============================================================
+    function triggerRotateTransition() {
+      if (isTransitioning) return;
+      isTransitioning = true;
+      playPopSound(480, 0.12);
+
+      const overlay = document.getElementById('rotate-phone-overlay');
+      overlay.classList.remove('running');
+      void overlay.offsetWidth;
+      overlay.classList.add('active', 'running');
+
+      setTimeout(() => {
+        overlay.classList.remove('active', 'running');
+        isTransitioning = false;
+        openCurtainShowcase();
+      }, 3000);
+    }
+
+    // ============================================================
+    // ALUR 4 HALAMAN TIRAI BELUDRU MERAH + BUKU BINDER + MEMORIES + VIDEO BIOSKOP
+    // ============================================================
+    function openCurtainShowcase() {
+      currentScreen = 5;
+      const decor = document.getElementById('scrapbook-decorations');
+      if (decor) decor.style.display = 'none';
+
+      ['screen-1', 'screen-2', 'screen-3', 'screen-4'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.classList.add('hidden');
+          el.classList.remove('flex');
+        }
+      });
+
+      const showcase = document.getElementById('curtain-showcase');
+      showcase.classList.remove('hidden');
+      showcase.classList.add('flex', 'screen-enter');
+
+      renderCinemaReelTabs();
+      loadCinemaReel(0, false);
+      goToCurtainPage(1);
+    }
+
+    function goToCurtainPage(pageNum) {
+      currentCurtainPage = pageNum;
+      playPopSound(540 + pageNum * 45, 0.08);
+
+      const badge = document.getElementById('curtain-step-badge');
+      if (badge) {
+        badge.textContent = `${pageNum} / 4`;
+      }
+
+      for (let i = 1; i <= 4; i++) {
+        const pageEl = document.getElementById(`curtain-page-${i}`);
+        if (!pageEl) continue;
+        if (i === pageNum) {
+          pageEl.classList.remove('hidden');
+          pageEl.classList.add('flex', 'screen-enter');
+        } else {
+          pageEl.classList.add('hidden');
+          pageEl.classList.remove('flex', 'screen-enter');
+        }
+      }
+
+      const videoEl = document.getElementById('cinema-video-player');
+      if (pageNum === 2) {
+        startBinderTyping();
+      } else if (letterInterval) {
+        clearInterval(letterInterval);
+        letterInterval = null;
+      }
+
+      if (pageNum !== 4 && videoEl && !videoEl.paused) {
+        videoEl.pause();
+        updateCinemaPlayButtonUI();
+        startCustomBgm();
+      }
+    }
+
+    function startBinderTyping() {
+      const target = document.getElementById('binder-letter-text');
+      if (!target) return;
+
+      if (letterInterval) {
+        clearInterval(letterInterval);
+        letterInterval = null;
+      }
+
+      target.textContent = '';
+      target.classList.add('typing-cursor');
+
+      let idx = 0;
+      letterInterval = setInterval(() => {
+        target.textContent += BINDER_LETTER.charAt(idx);
+        idx++;
+        if (idx >= BINDER_LETTER.length) {
+          clearInterval(letterInterval);
+          letterInterval = null;
+          target.classList.remove('typing-cursor');
+        }
+      }, 24);
+    }
+
+    function handleFavoritePhotoUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const imgEl = document.getElementById('favorite-person-img');
+        if (imgEl && e.target && e.target.result) {
+          imgEl.src = e.target.result;
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // ============================================================
+    // KONTROL LAYAR BIOSKOP (VIDEO MOMENTS)
+    // ============================================================
+    function formatTimeSeconds(sec) {
+      if (!Number.isFinite(sec) || sec < 0) return '0:00';
+      const total = Math.floor(sec);
+      const mins = Math.floor(total / 60);
+      const rem = total % 60;
+      return `${mins}:${rem < 10 ? '0' : ''}${rem}`;
+    }
+
+    function renderCinemaReelTabs() {
+      const tabsContainer = document.getElementById('cinema-reel-tabs');
+      if (!tabsContainer) return;
+
+      tabsContainer.innerHTML = '';
+      CINEMA_REELS.forEach((reel, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isActive = idx === currentReelIndex;
+        btn.className = isActive
+          ? 'px-2.5 py-1.5 rounded-lg bg-rose-600/90 text-white text-[11px] font-semibold border border-amber-300/60 text-left truncate cursor-pointer shadow'
+          : 'px-2.5 py-1.5 rounded-lg bg-zinc-900/90 hover:bg-zinc-800 text-zinc-300 text-[11px] font-medium border border-white/10 text-left truncate cursor-pointer transition';
+        btn.textContent = reel.shortLabel;
+        btn.onclick = () => loadCinemaReel(idx, Boolean(reel.src));
+        tabsContainer.appendChild(btn);
+      });
+    }
+
+    function loadCinemaReel(index, autoPlay = false) {
+      const total = CINEMA_REELS.length;
+      currentReelIndex = ((index % total) + total) % total;
+      const reel = CINEMA_REELS[currentReelIndex];
+
+      document.getElementById('cinema-reel-badge').textContent = reel.badge;
+      document.getElementById('cinema-reel-title').textContent = reel.title;
+      document.getElementById('cinema-empty-title').textContent =
+        `Video "${reel.title}" belum tersedia`;
+
+      const videoEl = document.getElementById('cinema-video-player');
+      const emptyEl = document.getElementById('cinema-empty-state');
+      const playBtn = document.getElementById('cinema-play-btn');
+
+      renderCinemaReelTabs();
+
+      if (reel.src && reel.src.trim() !== '') {
+        emptyEl.classList.add('hidden');
+        videoEl.classList.remove('hidden');
+        videoEl.src = reel.src;
+        videoEl.load();
+        playBtn.disabled = false;
+
+        if (autoPlay) {
+          pauseCustomBgm();
+          videoEl.play().catch(() => { });
+        }
+      } else {
+        videoEl.pause();
+        videoEl.removeAttribute('src');
+        videoEl.classList.add('hidden');
+        emptyEl.classList.remove('hidden');
+        playBtn.disabled = true;
+        startCustomBgm();
+      }
+
+      updateCinemaProgress();
+      updateCinemaPlayButtonUI();
+    }
+
+    function updateCinemaPlayButtonUI() {
+      const videoEl = document.getElementById('cinema-video-player');
+      const iconEl = document.getElementById('cinema-play-icon');
+      const labelEl = document.getElementById('cinema-play-label');
+      const isPlaying = Boolean(videoEl && !videoEl.classList.contains('hidden') && !videoEl.paused);
+
+      if (iconEl) iconEl.textContent = isPlaying ? '⏸' : '▶';
+      if (labelEl) labelEl.textContent = isPlaying ? 'Pause' : 'Play';
+    }
+
+    function toggleCinemaPlayPause() {
+      const reel = CINEMA_REELS[currentReelIndex];
+      const videoEl = document.getElementById('cinema-video-player');
+      if (!reel || !reel.src || !videoEl) return;
+
+      if (videoEl.paused) {
+        pauseCustomBgm();
+        videoEl.play().catch(() => { });
+      } else {
+        videoEl.pause();
+        startCustomBgm();
+      }
+      updateCinemaPlayButtonUI();
+    }
+
+    function skipCinemaReel(delta) {
+      playPopSound(560, 0.07);
+      const nextIdx = currentReelIndex + delta;
+      const nextReel = CINEMA_REELS[((nextIdx % CINEMA_REELS.length) + CINEMA_REELS.length) % CINEMA_REELS.length];
+      loadCinemaReel(nextIdx, Boolean(nextReel && nextReel.src));
+    }
+
+    function handleCinemaVideoEnded() {
+      updateCinemaPlayButtonUI();
+      startCustomBgm();
+      const nextIdx = (currentReelIndex + 1) % CINEMA_REELS.length;
+      const nextReel = CINEMA_REELS[nextIdx];
+      if (nextReel && nextReel.src) {
+        loadCinemaReel(nextIdx, true);
+      }
+    }
+
+    function updateCinemaProgress() {
+      const videoEl = document.getElementById('cinema-video-player');
+      const fillEl = document.getElementById('cinema-progress-fill');
+      const curEl = document.getElementById('cinema-current-time');
+      const durEl = document.getElementById('cinema-duration-time');
+
+      if (!videoEl || videoEl.classList.contains('hidden') || !Number.isFinite(videoEl.duration) || videoEl.duration <= 0) {
+        if (fillEl) fillEl.style.width = '0%';
+        if (curEl) curEl.textContent = '0:00';
+        if (durEl) durEl.textContent = '0:00';
+        return;
+      }
+
+      const pct = Math.min(100, Math.max(0, (videoEl.currentTime / videoEl.duration) * 100));
+      if (fillEl) fillEl.style.width = `${pct}%`;
+      if (curEl) curEl.textContent = formatTimeSeconds(videoEl.currentTime);
+      if (durEl) durEl.textContent = formatTimeSeconds(videoEl.duration);
+    }
+
+    function seekCinemaVideo(event) {
+      const videoEl = document.getElementById('cinema-video-player');
+      if (!videoEl || videoEl.classList.contains('hidden') || !Number.isFinite(videoEl.duration) || videoEl.duration <= 0) {
+        return;
+      }
+      const rect = event.currentTarget.getBoundingClientRect();
+      const ratio = Math.min(1, Math.max(0, (event.clientX - rect.left) / rect.width));
+      videoEl.currentTime = ratio * videoEl.duration;
+      updateCinemaProgress();
+    }
+
+    function toggleCinemaMute() {
+      const videoEl = document.getElementById('cinema-video-player');
+      const iconEl = document.getElementById('cinema-mute-icon');
+      const labelEl = document.getElementById('cinema-mute-label');
+      if (!videoEl) return;
+
+      videoEl.muted = !videoEl.muted;
+      if (iconEl) iconEl.textContent = videoEl.muted ? '🔇' : '🔊';
+      if (labelEl) labelEl.textContent = videoEl.muted ? 'Muted' : 'Audio';
+    }
+
+    function endCurtainFlow() {
+      playPopSound(680, 0.12);
+      const videoEl = document.getElementById('cinema-video-player');
+      if (videoEl && !videoEl.paused) {
+        videoEl.pause();
+      }
+      if (letterInterval) {
+        clearInterval(letterInterval);
+        letterInterval = null;
+      }
+
+      const showcase = document.getElementById('curtain-showcase');
+      showcase.classList.add('hidden');
+      showcase.classList.remove('flex', 'screen-enter');
+
+      currentCurtainPage = 1;
+      showScreen(1);
+    }
+
+    window.addEventListener('resize', () => {
+      if (currentScreen === 4 && score < TARGET_SCORE) {
+        placeSpiderRandomly(true);
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      updateSoundButtonUI();
+    });
+  </script>
+</body>
+
+</html>
